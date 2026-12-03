@@ -7,7 +7,7 @@ It is a harmless demo program: it reads no other file, uses no network and chang
 ## Build
 
 ```
-gcc -O2 -static report.c -o report.exe
+gcc -O2 -static main.c -o report.exe
 ```
 
 ## Run
@@ -18,7 +18,7 @@ report.exe              save it in the Output folder of an isolated runtime, if 
 ```
 
 When there is no folder to save in, it only prints the summary and writes nothing.
-After saving, it opens the file in Notepad.
+After saving, it shows the file in a small window of its own (close it with the button or Esc).
 
 ## Output
 
